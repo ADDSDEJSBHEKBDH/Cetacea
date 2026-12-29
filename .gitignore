@@ -1,0 +1,19 @@
+# Windows 系统文件
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# Office 临时文件
+~$*
+
+# 编译产物
+*.exe
+*.o
+*.obj
+*.tmp
+
+# 编辑器/IDE
+.vscode/
+.idea/
